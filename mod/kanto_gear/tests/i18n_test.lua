@@ -67,7 +67,7 @@ check(i18n:text("PIKACHU") == "PIKACHU",
 local _, _, theme = loadModule("core/theme.lua")()
 theme.i18n = i18n
 local types = { "NORMAL", "FIGHTING", "FLYING", "POISON", "GROUND", "ROCK", "BUG",
-  "GHOST", "STEEL", "FIRE", "WATER", "GRASS", "ELECTRIC", "PSYCHIC", "ICE", "DRAGON", "DARK", "FAIRY" }
+  "GHOST", "STEEL", "FIRE", "WATER", "GRASS", "ELECTRIC", "PSYCHIC", "ICE", "DRAGON", "DARK", "FAIRY", "STELLAR" }
 local statuses = { "SLP", "PAR", "PSN", "TOX", "BRN", "FRZ", "FNT" }
 for locale, catalog in pairs(catalogs) do
   selected = locale

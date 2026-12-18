@@ -9,6 +9,14 @@ A DS-inspired Pokégear and C-Gear companion mod for **Pokémon Gen 1–3** in
 Gold, Silver, Crystal, Ruby, Sapphire, FireRed, LeafGreen and Emerald.
 Play on Android, Windows or Linux, with an optional phone browser display.
 
+> **Gear Link** is a temporary fork of Kanto Gear, kept while upstream is quiet.
+> It keeps the mod ID `kanto_gear`, so saves and other mods' integrations carry
+> over. It adds a battle extensions API, so other mods can show their battle-menu
+> features in the GEAR and FULL GEAR battle views: type chips, Mega / Z-Move / Tera
+> and Dynamax buttons, their moves on the move cards, and accurate type hints.
+> Get its builds from [poooooby/gear-link releases](https://github.com/poooooby/gear-link/releases).
+> The links below go to upstream.
+
 <p>
   <a href="https://github.com/AverageConsumer/kanto-gear/releases/latest"><img src="https://img.shields.io/github/v/release/AverageConsumer/kanto-gear?label=release&color=5c8a3c" alt="Latest release"></a>
   <a href="https://github.com/AverageConsumer/kanto-gear/releases"><img src="https://img.shields.io/github/downloads/AverageConsumer/kanto-gear/total?label=downloads&color=2f81f7" alt="Total downloads"></a>

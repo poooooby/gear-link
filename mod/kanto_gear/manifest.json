@@ -1,7 +1,7 @@
 {
   "id": "kanto_gear",
   "name": "Kanto Gear",
-  "version": "4.6.5",
+  "version": "4.7.0",
   "api": 3,
   "entry": "main.lua",
   "category": "UI",
@@ -14,5 +14,5 @@
   "conflicts": [],
   "permissions": ["engine_internals", "network", "compute"],
   "description": "Companion UI for Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, FireRed, LeafGreen and Emerald, with live maps, battle controls, route progress, notes, Day-Care and Calendar apps. Requires Gen1Recomp 0.3.93 or newer (mod API 3).",
-  "github": "AverageConsumer/kanto-gear"
+  "github": "poooooby/gear-link"
 }
