@@ -1,8 +1,11 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Download the latest Kanto Gear ZIP
-    url: https://github.com/AverageConsumer/kanto-gear/releases/latest
-    about: Import the ZIP through Recomp's Mods menu to install or update Kanto Gear.
+  - name: Download the latest Gear Link ZIP
+    url: https://github.com/poooooby/gear-link/releases/latest
+    about: Import the ZIP through Recomp's Mods menu to install or update Gear Link. It replaces Kanto Gear.
   - name: Gen1Recomp issues
     url: https://github.com/bryanthaboi/gen1recomp/issues
-    about: Problems with the game itself, ROM import or Recomp crashes without Kanto Gear belong here.
+    about: Problems with the game itself, ROM import or Recomp crashes without Gear Link belong here.
+  - name: Upstream Kanto Gear
+    url: https://github.com/AverageConsumer/kanto-gear/issues
+    about: Problems that also happen with the original Kanto Gear, without Gear Link installed.

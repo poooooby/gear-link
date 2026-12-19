@@ -26,7 +26,7 @@ function I18N.new(loadCatalog, selectedLanguage)
   }, I18N)
   for _, code in ipairs({ "de", "es", "fr", "ja", "it", "pt-BR" }) do
     self.catalogs[code] = assert(loadCatalog(code),
-      "missing Kanto Gear language catalog: " .. code)
+      "missing Gear Link language catalog: " .. code)
   end
   return self
 end

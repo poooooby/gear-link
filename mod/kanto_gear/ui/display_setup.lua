@@ -21,7 +21,7 @@ function View.draw(G, viewport, model, theme)
     title, description = "USING ONE SCREEN", "Your second display is not ready."
     rows = { {label="KEEP ONE SCREEN",enabled=true}, {label="TRY SECOND SCREEN",enabled=true} }
   else
-    title, description = "WELCOME TO KANTO GEAR", "Choose how to show the game and Gear."
+    title, description = "WELCOME TO GEAR LINK", "Choose how to show the game and Gear."
     rows = { {label="ONE SCREEN",enabled=true}, {label=model.candidate and "TWO SCREENS (DETECTED)" or "TWO SCREENS",enabled=true},
       {label="FULLSCREEN SWAP (Y / F6)",enabled=true}, {label="PHONE / BROWSER",enabled=true} }
   end
@@ -68,7 +68,7 @@ function View.draw(G, viewport, model, theme)
     rect(selected and c.accent or c.row,b.x,b.y,b.w,b.h)
     centered(font,row.label,b.x,b.y,b.w,b.h,row.enabled and (selected and (dark and c.body or "ffffff") or c.ink) or c.muted,theme.fontMetrics)
   end
-  local footer = model.stage=="output" and "KANTO GEAR"
+  local footer = model.stage=="output" and "GEAR LINK"
     or model.stage=="test" and ("Returns in "..math.max(0,math.ceil(model.remaining)).."s  /  B: Back")
     or "D-Pad: Choose   A: Confirm   B: One screen"
   centered(small,footer,x+pad,y+cardH-pad-footerH,cardW-2*pad,footerH,c.muted,theme.smallMetrics)

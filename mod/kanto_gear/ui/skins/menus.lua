@@ -604,9 +604,9 @@ return function(H, ui, K)
       glint(wordRight + 2, 89, math.max(0, size - 2), hex("f8e070"))
     end
 
-    -- Kanto Gear line with version chip
+    -- Gear Link line with version chip
     if t >= BOOT.word + BOOT.wordLen * 0.6 then
-      local gear = translate("KANTO GEAR")
+      local gear = translate("GEAR LINK")
       local version = tostring(model.version or "4.0")
       local gw = self:partyInfoWidth(gear)
       local vw = self:partyInfoWidth(version)

@@ -212,7 +212,7 @@ return {
   ["ATTACK DETAILS"] = "DETALLES DE ATAQUES",
   ["CATCH CHANCES"] = "PROBABILIDAD DE CAPTURA",
   ["GAME CLOCK"] = "RELOJ DEL JUEGO",
-  ["Language of Kanto Gear. Game translations are separate mods."] = false,
+  ["Language of Gear Link. Game translations are separate mods."] = false,
   ["Choose a light or dark companion. Auto follows the time of day."] = false,
   ["Choose the game clock or your device clock. Games without a clock use device time."] = false,
   ["Show 12-hour or 24-hour time. System follows your device preference."] = false,

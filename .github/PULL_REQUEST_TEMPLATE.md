@@ -8,6 +8,6 @@ Link the related issue, if there is one.
 List the checks you ran and their results. Mention any relevant checks still
 needed. For UI changes, include before/after previews in Gen 1/2, Light and Dark.
 
-See [CONTRIBUTING.md](https://github.com/AverageConsumer/kanto-gear/blob/main/CONTRIBUTING.md)
-and the [development guide](https://github.com/AverageConsumer/kanto-gear/blob/main/DEVELOPMENT.md)
+See [CONTRIBUTING.md](https://github.com/poooooby/gear-link/blob/main/CONTRIBUTING.md)
+and the [development guide](https://github.com/poooooby/gear-link/blob/main/DEVELOPMENT.md)
 for the project contracts, tests and preview tools.

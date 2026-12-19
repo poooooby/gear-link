@@ -318,7 +318,7 @@ return function(
     if type(out) ~= "table" or not mod.find("gen1_modern_ui") then return out end
     return mod.ui.insertBefore(out, "MODS", {
       id = mod.id .. ".options",
-      label = "KANTO GEAR",
+      label = "GEAR LINK",
       onSelect = function()
         local manager = mod.ui.push(game, "ManagerState")
         local own = manager.byId and manager.byId[mod.id]

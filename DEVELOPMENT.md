@@ -1,6 +1,7 @@
-# Working on Kanto Gear
+# Working on Gear Link
 
-Kanto Gear is a Lua mod for Recomp. `mod/kanto_gear/main.lua` connects its
+Gear Link, a fork of Kanto Gear, is a Lua mod for Recomp. It keeps Kanto Gear's
+mod ID, `kanto_gear`, and its source folder. `mod/kanto_gear/main.lua` connects its
 modules in a defined order. Start with the responsible module below rather
 than adding screen or game logic to the entry point.
 

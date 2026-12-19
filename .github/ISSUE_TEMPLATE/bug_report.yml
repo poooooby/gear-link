@@ -1,13 +1,13 @@
 name: Bug report
-description: Something in Kanto Gear does not work as expected.
+description: Something in Gear Link does not work as expected.
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping improve Kanto Gear. Please check that you use the
+        Thanks for helping improve Gear Link. Please check that you use the
         [latest official Gen1Recomp](https://github.com/bryanthaboi/gen1recomp/releases/latest)
-        and the [latest Kanto Gear release](https://github.com/AverageConsumer/kanto-gear/releases/latest) first.
+        and the [latest Gear Link release](https://github.com/poooooby/gear-link/releases/latest) first.
   - type: dropdown
     id: game
     attributes:
@@ -26,7 +26,7 @@ body:
     id: versions
     attributes:
       label: Recomp and Gear versions
-      placeholder: e.g. Recomp 0.3.74, Kanto Gear 4.3.1
+      placeholder: e.g. Recomp 0.3.96, Gear Link 4.7.0
     validations:
       required: true
   - type: dropdown

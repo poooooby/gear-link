@@ -200,7 +200,7 @@ return {
   ["ATTACK DETAILS"] = "DETTAGLI MOSSE",
   ["CATCH CHANCES"] = "PROBABILITÀ DI CATTURA",
   ["GAME CLOCK"] = "OROLOGIO DI GIOCO",
-  ["Language of Kanto Gear. Game translations are separate mods."] = "Lingua di Kanto Gear. Per tradurre il gioco serve una mod separata.",
+  ["Language of Gear Link. Game translations are separate mods."] = "Lingua di Gear Link. Per tradurre il gioco serve una mod separata.",
   ["Choose a light or dark companion. Auto follows the time of day."] = "Scegli un tema chiaro o scuro. Auto segue l'ora del giorno.",
   ["Choose the game clock or your device clock. Games without a clock use device time."] = "Usa l'orologio del gioco o del dispositivo. I giochi senza orologio usano l'ora del dispositivo.",
   ["Show 12-hour or 24-hour time. System follows your device preference."] = "Mostra l'ora in formato 12 o 24 ore. Sistema segue le impostazioni del dispositivo.",

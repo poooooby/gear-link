@@ -282,7 +282,7 @@ return {
   ["ATTACK DETAILS"] = "わざのしょうさい",
   ["CATCH CHANCES"] = "つかまえるかくりつ",
   ["GAME CLOCK"] = "ゲームとけい",
-  ["Language of Kanto Gear. Game translations are separate mods."] = "カントーギヤーのげんご。ゲームげんごはほかモッド",
+  ["Language of Gear Link. Game translations are separate mods."] = "ギヤーリンクのげんご。ゲームげんごはほかモッド",
   ["Choose a light or dark companion. Auto follows the time of day."] = "あかるいかくらいのコンパニオンをえらびます。じどうはじかんたいにあわせます。",
   ["Choose the game clock or your device clock. Games without a clock use device time."] = "ゲームのとけいかそうちのとけいをえらびます。とけいのないゲームはそうちのじかんをつかいます。",
   ["Show 12-hour or 24-hour time. System follows your device preference."] = "12じかんか24じかんでじこくをひょうじします。システムはそうちのせっていにしたがいます。",
