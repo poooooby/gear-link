@@ -11,6 +11,7 @@
 /.worktrees/
 /.research/
 /tools/test.local.json
+/.claude/
 /mod/diagnostics/
 __pycache__/
 
