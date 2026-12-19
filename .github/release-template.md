@@ -15,7 +15,6 @@
 
 ## Install
 
-Import `kanto_gear-X.Y.Z.zip` below, or update from the
-[Mod Index](https://bryanthaboi.github.io/gen1recomp-mod-index/) when the listing
-is available. The same ZIP works on Android,
-Windows and Linux. It includes no ROM or save.
+Import `kanto_gear-X.Y.Z.zip` below, or update from Recomp's MODS tab once Gear
+Link is installed. It replaces an installed Kanto Gear and keeps its settings and
+notes. The same ZIP works on Android, Windows and Linux. It includes no ROM or save.

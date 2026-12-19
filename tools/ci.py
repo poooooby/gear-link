@@ -159,7 +159,7 @@ def main():
     print(f'Verified release assets from {commit}: SHA256 {digest}', flush=True)
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
-            summary.write(f'### Verified Kanto Gear {manifest["version"]}\n\nSource: `{commit}`\n\nZIP SHA-256: `{digest}`\n')
+            summary.write(f'### Verified Gear Link {manifest["version"]}\n\nSource: `{commit}`\n\nZIP SHA-256: `{digest}`\n')
 
 
 if __name__ == '__main__':

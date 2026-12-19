@@ -5,10 +5,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## What this is
 
 Gear Link: a temporary fork (`origin` poooooby/gear-link, `upstream` AverageConsumer/kanto-gear)
-of Kanto Gear, a Lua companion-screen mod for Gen1Recomp covering Gen 1–3. The mod ID stays
-`kanto_gear` and the manifest name stays "Kanto Gear", so other mods' `mod.find("kanto_gear")`
-keeps working. Fork additions: the battle extensions API (`exports.battleUi`), the OmniUI
-battle-view pause, the Stellar type, and the kana Japanese catalog.
+of Kanto Gear, a Lua companion-screen mod for Gen1Recomp covering Gen 1–3. The manifest name is
+"Gear Link", but the mod ID, the `mod/kanto_gear/` folder and the `kanto_gear-<version>.zip`
+asset name stay `kanto_gear`: other mods call `mod.find("kanto_gear")`, an import replaces an
+installed Kanto Gear in place (`mods/<id>`), and the launcher's update check prefers an asset
+named `<id>-<version>.zip`. Never change the ID. Fork additions: the battle extensions API
+(`exports.battleUi`), the OmniUI battle-view pause, the Stellar type, and the kana Japanese catalog.
 
 `DEVELOPMENT.md` is the canonical guide: project map, contracts to preserve, the store-module and
 battle-extension interfaces, translations, packaging and release flow. Read the relevant section
@@ -76,6 +78,26 @@ Catalogs in `mod/kanto_gear/i18n/catalogs/` (de, es, fr, it, ja, pt-BR) are keye
 text; `false` marks an untranslated entry that falls back to English. Adding a type ID means
 updating every catalog (`TYPE|X` and `TYPE SHORT|X`), the type list in `tests/i18n_test.lua`, and
 the type tables in `core/theme.lua`, `ui/skins/chrome.lua` and `ui/skins/case.lua`.
+
+## Releases
+
+- Only `mod/kanto_gear/` ships. `tools/package.py` builds from `git archive HEAD mod/kanto_gear`,
+  puts the mod files at the ZIP root (`manifest.json` at the top, the shape the launcher's
+  `LauncherMods.locateRoot` accepts) and leaves out dotfiles and every path listed in
+  `.modkitignore`. It asserts no `tests/` file slips through.
+- `.modkitignore` takes exact paths relative to the mod folder, one per line, with `#` comments.
+  There are no globs or directory patterns (same rule as the engine's `tools/modkit.py`
+  `mod_files`). Regenerate it with `--sync-ignore` whenever a test file is added, removed or
+  renamed, and commit it. Never hand-edit it with a pattern.
+- Release flow (upstream's, kept): a "Prepare release" commit bumps `manifest.json` `version` and
+  adds `release-notes/vX.Y.Z.md` (from `.github/release-template.md`). Merge to `main` and wait for
+  CI to pass, then push an annotated tag `vX.Y.Z` on that commit. `.github/workflows/release.yml`
+  reruns CI and `tools/ci.py --tag` checks that the tag is `v` + the manifest version, sits on
+  `origin/main` and has tracked notes. The build is made twice and must match byte for byte, and
+  the publish job (only on `poooooby/gear-link`) attaches the ZIP, `.verification.json` and
+  `.sha256`. Don't upload release assets by hand.
+- The launcher's update check (`src/mods/ModUpdate.lua` in the engine) reads releases from the
+  manifest's `github` repo, needs a semver tag, and prefers the asset `kanto_gear-<version>.zip`.
 
 ## Testing the real game
 

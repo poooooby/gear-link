@@ -1,6 +1,6 @@
 {
   "id": "kanto_gear",
-  "name": "Kanto Gear",
+  "name": "Gear Link",
   "version": "4.7.0",
   "api": 3,
   "entry": "main.lua",
@@ -13,6 +13,6 @@
   "optional_dependencies": [],
   "conflicts": [],
   "permissions": ["engine_internals", "network", "compute"],
-  "description": "Companion UI for Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, FireRed, LeafGreen and Emerald, with live maps, battle controls, route progress, notes, Day-Care and Calendar apps. Requires Gen1Recomp 0.3.93 or newer (mod API 3).",
+  "description": "Kanto Gear fork. Companion UI for Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, FireRed, LeafGreen and Emerald, with live maps, battle controls, route progress, notes, Day-Care and Calendar apps. Shows other mods' battle features, such as Mega, Z-Move, Tera and Dynamax, in its battle view. Replaces Kanto Gear. Requires Gen1Recomp 0.3.93 or newer (mod API 3).",
   "github": "poooooby/gear-link"
 }

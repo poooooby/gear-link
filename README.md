@@ -65,9 +65,9 @@ Gear Link is not on the Mod Index; use the release ZIP.
 
 Gear Link **replaces** Kanto Gear rather than installing beside it. Both use the
 mod ID `kanto_gear`, so your options, notes, stamps and other mods' integrations
-carry over, and Recomp still lists it as **Kanto Gear**. To go back, import an
-upstream Kanto Gear ZIP over it. Gear Link checks this fork, not upstream, for
-updates.
+carry over. Recomp lists it as **Gear Link**, and importing it over Kanto Gear
+replaces that install. To go back, import an upstream Kanto Gear ZIP over it.
+Gear Link checks this fork, not upstream, for updates.
 
 Gear Link 4.7.0 requires **Gen1Recomp 0.3.93 or newer (mod API 3)**.
 Update Recomp before importing this version. Recomp 0.3.92 and earlier cannot
@@ -269,7 +269,7 @@ preferences only in that browser; it never saves pairing credentials.
 
 To return without connecting a phone, tap **Use One Screen** on the pairing
 card. This saves **Combined Screen / Auto** and closes the phone connection.
-You can also open Recomp's **Mods → Kanto Gear → Options → Display Mode**;
+You can also open Recomp's **Mods → Gear Link → Options → Display Mode**;
 the pairing card stays out of the way while those settings are open.
 
 This uses a local, **unencrypted** connection, with no account or external service.

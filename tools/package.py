@@ -60,7 +60,7 @@ def main():
         assert source_text.count(marker) == 1
         source_text = source_text.replace(marker, f"KGPROF v=1 kind=build source={commit} variant=phone-profile version=")
         files[path] = source_text.encode("utf-8")
-        manifest["name"] = "Kanto Gear (Phone diagnostics)"
+        manifest["name"] = "Gear Link (Phone diagnostics)"
         files["manifest.json"] = (json.dumps(manifest, indent=2) + "\n").encode("utf-8")
     suffix = "-phone-profile" if args.profile else ""
     output = args.output or ROOT / "dist" / f"kanto_gear-{manifest['version']}{suffix}.zip"
