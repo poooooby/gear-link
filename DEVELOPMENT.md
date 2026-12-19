@@ -330,6 +330,12 @@ game's move menu was (GEAR or FULL GEAR, a Gear display, nothing standing it
 down). Use it to keep your own in-game control out of sight then. It reads the
 last frame's stand-down state, so a store module's `shown()` may call it.
 
+While `hosting()` is `true` the Gear also pauses OmniUI's battle view through
+OmniUI's `setBattleChromePaused`, so OmniUI's menu and HP cards leave the game
+screen. The Gear tells OmniUI only when hosting changes, and resumes only a pause
+it set. A mod that also calls `setBattleChromePaused` should leave it alone while
+`hosting()` is `true`, or the two will undo each other.
+
 A provider that errors is logged once and asked no more until the next game is
 bound. `tests/battle_extensions_test.lua` (the registry) and
 `tests/gen3_battle_extensions_test.lua` (a native Gen 3 battle) exercise the

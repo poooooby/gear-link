@@ -97,6 +97,32 @@ return function(displayRuntime, mod, session)
     return ok and owned == true
   end
 
+  -- OmniUI draws its own battle menu and HP cards on the game screen. While the
+  -- Gear hosts the battle, OmniUI's battle drawing is paused through its public
+  -- setBattleChromePaused, so the game screen is clear as GEAR intends. Called
+  -- once per update; OmniUI is told only when hosting changes, and the Gear
+  -- resumes only a pause it set itself.
+  local function omniPause()
+    if type(mod.find) ~= "function" then return nil end
+    local ok, omni = pcall(mod.find, "omni_ui")
+    local pause = ok and type(omni) == "table" and type(omni.exports) == "table"
+      and omni.exports.setBattleChromePaused
+    return type(pause) == "function" and pause or nil
+  end
+
+  function E.syncOmni()
+    local want = E.hosting()
+    if want == (E.omniWant == true) then return end
+    E.omniWant = want
+    local pause = (want or E.omniPaused) and omniPause()
+    if not pause then return end
+    local ok, err = pcall(pause, want)
+    if not ok then
+      mod.log:warn("could not %s OmniUI's battle view: %s", want and "pause" or "resume", tostring(err))
+    end
+    E.omniPaused = want and ok or false
+  end
+
   local function number(value)
     value = tonumber(value)
     if value and value == value and value >= 0 then return value end

@@ -96,6 +96,7 @@ return function(
 
   mod.hooks:wrap("core.update", function(next, updateGame, dt)
     displayRuntime.updatePhone()
+    if displayRuntime.battleExtensions then displayRuntime.battleExtensions.syncOmni() end
     if displayRuntime.updateDisplaySetup and displayRuntime.updateDisplaySetup(updateGame, dt) then return end
     return next(updateGame, dt)
   end, 1000)

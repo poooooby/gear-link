@@ -62,6 +62,42 @@ displayRuntime.gen3Presentation.owns = function() error("boom") end
 check(api.hosting() == false, "a failing ownership test is not hosting")
 displayRuntime.gen3Presentation.owns = function(kind) return kind == "panel" and owned end
 
+-- OmniUI: its battle drawing pauses while the Gear hosts, and resumes after
+local omniCalls = {}
+local omni = { exports = { setBattleChromePaused = function(paused) omniCalls[#omniCalls + 1] = paused end } }
+mod.find = function(id) return id == "omni_ui" and omni or nil end
+owned = false
+E.syncOmni()
+check(#omniCalls == 0, "OmniUI is not told anything while the game owns the panel")
+owned = true
+E.syncOmni()
+check(omniCalls[1] == true, "OmniUI's battle view pauses when the Gear starts hosting")
+E.syncOmni(); E.syncOmni()
+check(#omniCalls == 1, "OmniUI is told once, not every update")
+owned = false
+E.syncOmni()
+check(omniCalls[2] == false and #omniCalls == 2, "OmniUI's battle view resumes when hosting ends")
+E.syncOmni()
+check(#omniCalls == 2, "and is not resumed again")
+mod.find = function() return nil end
+owned = true
+E.syncOmni()
+mod.find = function(id) return id == "omni_ui" and omni or nil end
+owned = false
+E.syncOmni()
+check(#omniCalls == 2, "the Gear resumes only a pause it set (OmniUI arrived mid-battle)")
+local omniWarnings = #warnings
+omni.exports.setBattleChromePaused = function() error("omni down") end
+owned = true
+E.syncOmni()
+check(#warnings == omniWarnings + 1 and E.omniPaused == false, "a failing OmniUI pause is logged and not counted")
+omni.exports.setBattleChromePaused = function(paused) omniCalls[#omniCalls + 1] = paused end
+owned = false
+E.syncOmni()
+check(#omniCalls == 2, "and nothing is resumed that was never paused")
+mod.find = nil
+owned = true
+
 -- annotate: cards, effectiveness, categories, types, marks, chips and buttons
 local armed = false
 local cardCalls = 0
