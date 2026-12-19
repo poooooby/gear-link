@@ -1,26 +1,24 @@
 <div align="center">
 
-# Kanto Gear
+# Gear Link
 
-### Silph Link OS — Your adventure. Reconnected.
+### A Kanto Gear fork for battle mods
 
 A DS-inspired Pokégear and C-Gear companion mod for **Pokémon Gen 1–3** in
 [Gen1Recomp](https://github.com/bryanthaboi/gen1recomp): Red, Blue, Yellow,
 Gold, Silver, Crystal, Ruby, Sapphire, FireRed, LeafGreen and Emerald.
 Play on Android, Windows or Linux, with an optional phone browser display.
 
-> **Gear Link** is a temporary fork of Kanto Gear, kept while upstream is quiet.
-> It keeps the mod ID `kanto_gear`, so saves and other mods' integrations carry
-> over. It adds a battle extensions API, so other mods can show their battle-menu
-> features in the GEAR and FULL GEAR battle views: type chips, Mega / Z-Move / Tera
-> and Dynamax buttons, their moves on the move cards, and accurate type hints.
-> Get its builds from [poooooby/gear-link releases](https://github.com/poooooby/gear-link/releases).
-> The links below go to upstream.
+Gear Link is a temporary fork of [Kanto Gear](https://github.com/AverageConsumer/kanto-gear),
+kept while upstream is quiet. It has everything Kanto Gear 4.6.5 has, plus
+[battle extensions](#battle-mods-in-the-gear): other mods' battle-menu features,
+such as type chips, Mega / Z-Move / Tera and Dynamax buttons, and their moves,
+appear in the Gear's own battle view.
 
 <p>
-  <a href="https://github.com/AverageConsumer/kanto-gear/releases/latest"><img src="https://img.shields.io/github/v/release/AverageConsumer/kanto-gear?label=release&color=5c8a3c" alt="Latest release"></a>
-  <a href="https://github.com/AverageConsumer/kanto-gear/releases"><img src="https://img.shields.io/github/downloads/AverageConsumer/kanto-gear/total?label=downloads&color=2f81f7" alt="Total downloads"></a>
-  <a href="https://github.com/AverageConsumer/kanto-gear/actions/workflows/ci.yml"><img src="https://github.com/AverageConsumer/kanto-gear/actions/workflows/ci.yml/badge.svg?branch=main" alt="Source and package checks"></a>
+  <a href="https://github.com/poooooby/gear-link/releases/latest"><img src="https://img.shields.io/github/v/release/poooooby/gear-link?label=release&color=5c8a3c" alt="Latest release"></a>
+  <a href="https://github.com/poooooby/gear-link/releases"><img src="https://img.shields.io/github/downloads/poooooby/gear-link/total?label=downloads&color=2f81f7" alt="Total downloads"></a>
+  <a href="https://github.com/poooooby/gear-link/actions/workflows/ci.yml"><img src="https://github.com/poooooby/gear-link/actions/workflows/ci.yml/badge.svg?branch=main" alt="Source and package checks"></a>
 </p>
 
 <p>
@@ -30,13 +28,12 @@ Play on Android, Windows or Linux, with an optional phone browser display.
   <img src="screenshots/4.0-home-cgear-dark.png" width="24%" alt="C-Gear Dark Home">
 </p>
 
-**[Website](https://averageconsumer.github.io/kanto-gear/)
-· [Download ZIP](https://github.com/AverageConsumer/kanto-gear/releases/latest)
-· [Mod Index](https://bryanthaboi.github.io/gen1recomp-mod-index/)
-· [Report a problem](https://github.com/AverageConsumer/kanto-gear/issues)**
+**[Download ZIP](https://github.com/poooooby/gear-link/releases/latest)
+· [Report a problem](https://github.com/poooooby/gear-link/issues)
+· [Upstream Kanto Gear](https://github.com/AverageConsumer/kanto-gear)**
 
 <sub>[Get started](#get-started) · [Apps](#apps-and-tools) · [Progress](#progress-at-your-pace)
-· [Battles](#battles-your-way) · [Screens and phone](#one-screen-or-two)
+· [Battles](#battles-your-way) · [Battle mods](#battle-mods-in-the-gear) · [Screens and phone](#one-screen-or-two)
 · [Languages](#languages-and-online) · [FAQ](#common-questions)
 · [Feedback](#feedback) · [Credits](#credits)</sub>
 
@@ -45,7 +42,7 @@ Play on Android, Windows or Linux, with an optional phone browser display.
 ## Your companion in Kanto, Johto and Hoenn
 
 Keep the adventure on the game screen and your maps, team, notes and progress
-close at hand. Use Kanto Gear on a dual-screen handheld, a phone or your desktop,
+close at hand. Use the Gear on a dual-screen handheld, a phone or your desktop,
 with touch or a mouse.
 
 Choose **Pokégear** or **C-Gear**, each with Light, Dark and Auto variants.
@@ -57,18 +54,22 @@ The clock can follow the game or your device.
 
 1. Install [Gen1Recomp 0.3.93 or newer](https://github.com/bryanthaboi/gen1recomp/releases/latest)
    and import your own supported ROM.
-2. Import the **Kanto Gear ZIP** from the
-   [latest release](https://github.com/AverageConsumer/kanto-gear/releases/latest).
+2. Import the **Gear Link ZIP** (`kanto_gear-<version>.zip`) from the
+   [latest release](https://github.com/poooooby/gear-link/releases/latest).
 3. Enable the mod and start your game. The first-use display setup starts on one
    screen and helps you choose a layout. Open Gear's **Options** for theme,
    language and discovery level; **System → Display Setup** reopens the setup.
 
 The same ZIP works on Android, Windows and Linux. It includes no ROM or save.
-The Mod Index listing is temporarily unavailable because its installed scanner
-rejects mod API 3. [Index PR #333](https://github.com/bryanthaboi/gen1recomp-mod-index/pull/333)
-contains the compatibility fix; use the release ZIP while maintainer review and
-scanner deployment are pending.
-Kanto Gear 4.6.1 requires **Gen1Recomp 0.3.93 or newer (mod API 3)**.
+Gear Link is not on the Mod Index; use the release ZIP.
+
+Gear Link **replaces** Kanto Gear rather than installing beside it. Both use the
+mod ID `kanto_gear`, so your options, notes, stamps and other mods' integrations
+carry over, and Recomp still lists it as **Kanto Gear**. To go back, import an
+upstream Kanto Gear ZIP over it. Gear Link checks this fork, not upstream, for
+updates.
+
+Gear Link 4.7.0 requires **Gen1Recomp 0.3.93 or newer (mod API 3)**.
 Update Recomp before importing this version. Recomp 0.3.92 and earlier cannot
 load it; keep Kanto Gear 4.3.1 if you are staying on an older host.
 
@@ -188,6 +189,24 @@ when Gear cannot safely take ownership.
   <img src="screenshots/4.0-battle-moves-cgear-dark.png" width="49%" alt="C-Gear move selection">
 </p>
 
+## Battle mods in the Gear
+
+Mods that change the game's battle menu can show their features in the **Gear**
+and **Full Gear** battle views as well. This works in FireRed, LeafGreen, Ruby,
+Sapphire and Emerald.
+
+| Mod | What appears in the Gear |
+| --- | --- |
+| **WoobleDex** | The Mega Evolution, Ultra Burst, Z-Move or Tera button above the team strip. While Z-Power is picked, the move cards show the Z-Moves, and a move without one is refused. Full Gear cards show up to three types, Tera / Mega / Primal / Ultra marks, Stat Hints chips and the battle's own type hints. Facets' Stat Hints look comes along with WoobleDex's chips. |
+| **Galar Rising** | The DYNAMAX button, Max Moves and G-Max Moves on the move cards, and a DYNAMAX mark on a giant's card. The Gear still steps aside for Max Raids. |
+| **OmniUI** | OmniUI's battle menu and HP cards leave the game screen while the Gear shows the battle, so they don't appear twice. Companion and Info still show OmniUI's battle view. |
+
+Without such mods, Full Gear status cards still show each battler's current
+types, so Soak, Burn Up and Tera changes appear. Each mod needs a build with its
+Gear Link hookup; older builds keep working as before. Mod authors can add their
+own features through the
+[battle extensions interface](DEVELOPMENT.md#third-party-battle-extensions).
+
 ## One screen or two
 
 New installations start with the game and Gear together. A one-time setup on
@@ -277,7 +296,7 @@ or a separate translation mod.
 
 The Italian translation is AI-generated, with terminology checked against
 official Italian Pokemon sources. Corrections from Italian-speaking players
-are welcome: [open an issue](https://github.com/AverageConsumer/kanto-gear/issues)
+are welcome: [open an issue](https://github.com/poooooby/gear-link/issues)
 with the current text, your suggested wording and, if possible, a screenshot.
 
 Silph Connect is a **presence browser and proof of concept**. Friends, chat and
@@ -299,9 +318,17 @@ Artwork and available information vary by edition and settings.*
 
 ## Common questions
 
-### Is Kanto Gear an emulator or a standalone phone app?
+### How is Gear Link different from Kanto Gear?
 
-Kanto Gear is a Lua mod for Gen1Recomp. Recomp runs your game; Gear adds the
+Gear Link is Kanto Gear 4.6.5 plus battle extensions for other mods, the
+Stellar Tera type and a complete kana Japanese translation. It is a temporary
+fork kept while upstream is quiet, and its changes can be offered back upstream.
+Upstream's own releases and issues stay at
+[AverageConsumer/kanto-gear](https://github.com/AverageConsumer/kanto-gear).
+
+### Is Gear Link an emulator or a standalone phone app?
+
+Gear Link is a Lua mod for Gen1Recomp. Recomp runs your game; Gear adds the
 companion interface. Phone / Browser mode lets another device display Gear
 over local Wi-Fi while the game keeps running on the host.
 
@@ -317,24 +344,32 @@ Yes. Separately installed Recomp mods can register compatible apps. See the
 [store module interface](DEVELOPMENT.md#third-party-store-modules) for examples
 and supported behavior. Silph Store does not download or update those mods.
 
+### Can other mods add to the battle view?
+
+Yes, in Gen 3. See [Battle mods in the Gear](#battle-mods-in-the-gear) and the
+[battle extensions interface](DEVELOPMENT.md#third-party-battle-extensions).
+
 ## Feedback
 
-[Open a bug report](https://github.com/AverageConsumer/kanto-gear/issues/new?template=bug_report.yml) with your game,
+[Open a bug report](https://github.com/poooooby/gear-link/issues/new?template=bug_report.yml) with your game,
 device, Recomp and Gear versions, display and battle modes, other active mods,
 and steps to reproduce the problem. Screenshots and logs are welcome.
+Please report problems with Gear Link here rather than to upstream Kanto Gear.
 
-For wording corrections, use the [translation form](https://github.com/AverageConsumer/kanto-gear/issues/new?template=translation.yml).
+For wording corrections, use the [translation form](https://github.com/poooooby/gear-link/issues/new?template=translation.yml).
 See the [contributing guide](CONTRIBUTING.md) for code and translation contributions,
 or the [security policy](SECURITY.md) to report a vulnerability privately.
 
-[Release notes](https://github.com/AverageConsumer/kanto-gear/releases)
+[Release notes](https://github.com/poooooby/gear-link/releases)
 · [Translation contributions](DEVELOPMENT.md#translations)
 · [Font credits](mod/kanto_gear/ui/fonts/FONT_CREDITS.txt)
 
 ## Credits
 
-Kanto Gear is built on [Gen1Recomp](https://github.com/bryanthaboi/gen1recomp)
-and released under the [MIT License](LICENSE). Spanish was contributed by
+Kanto Gear was created by [**AverageConsumer**](https://github.com/AverageConsumer);
+Gear Link is maintained by [**poooooby**](https://github.com/poooooby). Both are
+built on [Gen1Recomp](https://github.com/bryanthaboi/gen1recomp) and released
+under the [MIT License](LICENSE). Spanish was contributed by
 **Desierto La Espada**, French by **Blastheaven2**, Japanese by **Theeohn**
 and Brazilian Portuguese by [**Solid One (@leomontenegro6)**](https://github.com/leomontenegro6),
 with translation assistance from Gemini.
@@ -361,8 +396,8 @@ Pokémon and related names are trademarks of their respective owners. This fan
 project is not affiliated with Nintendo, Game Freak, The Pokémon Company or
 Gen1Recomp.
 
-## Working on Kanto Gear
+## Working on Gear Link
 
 See the [development guide](DEVELOPMENT.md) for the project map, integration
 contracts, translations, tests and package builds. Changes and validation
-results are recorded in the [release notes](https://github.com/AverageConsumer/kanto-gear/releases).
+results are recorded in the [release notes](https://github.com/poooooby/gear-link/releases).
