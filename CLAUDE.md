@@ -65,7 +65,9 @@ python -m unittest discover -s tools -p ci_test.py; python tools/ci.py --output-
   `runtime/battle_views.lua` (classic) draw them; `runtime/battle_touch.lua` hit-tests them.
   Shared rects such as `battleActionRect` live in `ui/base/core.lua`, so drawing and touch agree.
 - **Exports for other mods.** `exports.modules` (Silph Store apps that take the whole screen) and
-  `exports.battleUi` (battle extensions, api 1). `battleUi.hosting()` is true while GEAR/FULL GEAR
+  `exports.battleUi` (battle extensions, api 1; `registerMoveScreen` lets a mod draw the HGSS move
+  screen itself, protected, through `runtime/battle_views.lua`'s `moveScreen` table: feature-detect it).
+  `battleUi.hosting()` is true while GEAR/FULL GEAR
   owns the battle panel; `battle_extensions.syncOmni()` pauses OmniUI's battle drawing then. The Gear
   never names a third-party mod in code; integrations live in the other mods
   (`../national_dex_gen3` = WoobleDex, `../max-raids` = Galar Rising).

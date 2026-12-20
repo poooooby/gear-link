@@ -197,7 +197,7 @@ Sapphire and Emerald.
 
 | Mod | What appears in the Gear |
 | --- | --- |
-| **WoobleDex** | The Mega Evolution, Ultra Burst, Z-Move or Tera button above the team strip. While Z-Power is picked, the move cards show the Z-Moves, and a move without one is refused. Full Gear cards show up to three types, Tera / Mega / Primal / Ultra marks, Stat Hints chips and the battle's own type hints. Facets' Stat Hints look comes along with WoobleDex's chips. |
+| **WoobleDex** | The Mega Evolution, Ultra Burst, Z-Move or Tera button above the team strip. While Z-Power is picked, the move cards show the Z-Moves, and a move without one is refused. Full Gear cards show up to three types, Tera / Mega / Primal / Ultra marks, Stat Hints chips and the battle's own type hints. Once a power-up is picked, the move screen takes on its look (a rainbow swirl for Mega, prism light for Ultra Burst, gold for Z-Moves, the Tera Type's crystal facets, red clouds for Galar Rising's Dynamax), in your Pokégear or C-Gear theme. Facets' Stat Hints look comes along with WoobleDex's chips. |
 | **Galar Rising** | The DYNAMAX button, Max Moves and G-Max Moves on the move cards, and a DYNAMAX mark on a giant's card. The Gear still steps aside for Max Raids. |
 | **OmniUI** | OmniUI's battle menu and HP cards leave the game screen while the Gear shows the battle, so they don't appear twice. Companion and Info still show OmniUI's battle view. |
 
